@@ -1,0 +1,32 @@
+{
+  "exact_allowlist_sha256": {
+    "MIT-compare-helper.txt": "6a4de978d8f80e88b6bad98e8cca94f3440da414907ad068812ba656c2c78049",
+    "MPL-2.0.txt": "3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04",
+    "NOTICE.md": "c81d2059332464253065fd219adcef68c803204848c7833ca574208b6ba97bcb",
+    "cacert-2026-11-05.pem": "427c064216761a1e72a8b30f0d954d08cb6e4435a82091fb865afd20c8497285",
+    "cacert-2026-11-05.pem.sha256": "ab1645ebeee4b507ae50d6d8a3519f56fbc93bd8d2e8661cd4df7c462d7283f5",
+    "certdata.txt": "3ec2b4d240dc12c747eaf450061db84af757c483bbda302f9e29ceb5d70be510",
+    "compare_anchors.py": "faf45ae2253bb0fdfe6b58d754fb3895fd8819856a5f15c7aed98727da0776c1",
+    "generate_anchors.py": "f8140c5b8cf15a050ad4e53707d6e327eab56a3031f4c63b5c734ad3fec72bb0",
+    "refresh/ANCHOR-IDENTITIES.json": "a61f8bba176170ab22b65a262fb030f5903ec45bfa00b724378bb266ea0434b0",
+    "refresh/ostls_b3_anchors.c": "397a98272f9f3d4bc6955c5ab2b9ee05a357ab85d2271c70339df6c6e8e4399c",
+    "refresh/ostls_b3_anchors.h": "0f8aaeb539b2b6438e4db2b4ad045e70b452d2339b781c31c9e7307ea246c4eb"
+  },
+  "inputs": {
+    "MPL_2.0": {
+      "sha256": "3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04",
+      "url": "https://www.mozilla.org/media/MPL/2.0/index.f75d2927d3c1.txt"
+    },
+    "dated_PEM": {
+      "sha256": "427c064216761a1e72a8b30f0d954d08cb6e4435a82091fb865afd20c8497285",
+      "url": "https://curl.se/ca/cacert-2026-11-05.pem"
+    },
+    "original_NSS_source": {
+      "sha256": "3ec2b4d240dc12c747eaf450061db84af757c483bbda302f9e29ceb5d70be510",
+      "url": "https://raw.githubusercontent.com/mozilla-firefox/firefox/7ff62457dcf126523608e2f4b90d232d49d58185/security/nss/lib/ckfw/builtins/certdata.txt"
+    }
+  },
+  "private_staging_only": true,
+  "snapshot": "2026-11-05",
+  "target": "corresponding trust source and notices (not the installable plugin)"
+}

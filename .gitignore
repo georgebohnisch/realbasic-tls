@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.mcp
+*.xSYM
+*.iso
+*.dmg
+*.img
+*.raw
+*.qcow2
+/local-build/
+/vendor/
+/Includes/
+/Glue Code/
