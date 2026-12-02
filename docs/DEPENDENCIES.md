@@ -4,8 +4,9 @@ This candidate carries the dated CA source/data and original runtime compatibili
 code, not the vendor toolchain, SDK, or full macTLS/BearSSL source trees. Each retains its own
 notice and rights. A privately generated build kit is not a release item.
 
-- macTLS: https://github.com/ptrickyy/macTLS/tree/36596d300673d811cd11747e681bcd8ec907850c
-  (Patrick Britton; root MIT license covers macTLS-authored code only).
+- macTLS: use [our fork at `36596d3`](https://github.com/georgebohnisch/macTLS/tree/36596d300673d811cd11747e681bcd8ec907850c) for builds.
+  The original [macTLS project](https://github.com/ptrickyy/macTLS) is by Patrick Britton.
+  Its root MIT license covers macTLS-authored code only.
 - BearSSL: upstream revision
   7bea48e5e850ab4cafbe68d3765cdaba13a86d6f, vendored in that precise
   macTLS checkout. BearSSL MIT notice: bearssl/LICENSE.txt.

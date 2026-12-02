@@ -19,9 +19,9 @@ Obtain independently:
   A differently serialized template may normalize to the same final XML.
   The final XML and each SDK input must match the manifest for exact RC
   verification. No vendor template, headers or glue source are supplied.
-- An independently obtained clean Git checkout of
-  [macTLS 36596d3](https://github.com/ptrickyy/macTLS/tree/36596d300673d811cd11747e681bcd8ec907850c);
-  its source tree already contains the pinned BearSSL sources.
+- A clean Git checkout of
+  [our macTLS fork at `36596d3`](https://github.com/georgebohnisch/macTLS/tree/36596d300673d811cd11747e681bcd8ec907850c).
+  This checkout includes the pinned BearSSL sources.
 
 On a macOS host with Python 3.11+ and Git, from the repository checkout:
 
